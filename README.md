@@ -2,6 +2,8 @@
 
 `task-cli` is a small Node.js command-line app for managing a local task list. It stores tasks in a `tasks.json` file in the directory where you run the command, so each folder can keep its own separate task list.
 
+Project reference: https://roadmap.sh/projects/task-tracker
+
 ## Features
 
 - Add a task with an auto-incrementing ID
